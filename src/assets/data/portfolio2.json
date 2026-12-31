@@ -137,7 +137,16 @@
       "github": "https://github.com/narottamaswal/mailtrack",
       "link": "https://hush-app.onrender.com/",
       "image": "assets/data/img.png"
+    },
+    {
+      "title": "AskHR",
+      "description": "Built an HR policy RAG assistant using Python, Qdrant and LangChain with region-based document versioning and filtering, cited answers, and MCP tools integrated with the codebase to apply for leave after user approval",
+      "tech": ["Python", "LangChain", "QDrant", "Google Cloud","Docker"],
+      "github": "https://github.com/narottamaswal/askhr",
+      "link": "https://hr-assistant-641815047111.us-central1.run.app/",
+      "image": "assets/data/askhr.png"
     }
+
   ],
 
   "achievements": [
